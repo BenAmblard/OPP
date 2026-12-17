@@ -1,0 +1,2 @@
+# The OPP loss (src/opp.py) only needs PyTorch.
+torch>=2.0
